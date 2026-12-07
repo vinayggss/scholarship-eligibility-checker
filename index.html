@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Scholarship &amp; Government Scheme Eligibility Checker</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css"><script src="/script.js" defer></script>
+</head>
+<body>
+<header><div class="wrap brand"><span class="monogram" aria-hidden="true">S</span> Student Scheme Finder</div></header>
+<main class="wrap">
+  <section class="intro"><p class="eyebrow">STUDENT ELIGIBILITY</p><h1>Scholarship &amp; Government Scheme Eligibility Checker</h1>
+    <p>Find central and Karnataka schemes that fit your education, household income and background.</p></section>
+  <div class="layout">
+    <section class="panel"><h2>Student details</h2><p class="hint">Fill in all seven fields to check your profile.</p>
+      <form id="profile">
+        <label class="wide">Student name<input name="name" required maxlength="100" autocomplete="name" placeholder="Enter your full name"></label>
+        <label>Age in years<input name="age" type="number" required min="1" max="120" placeholder="e.g. 19"></label>
+        {% for field, label, options in [('state','State or union territory of domicile',states), ('category','Category',categories), ('education','Current education level',levels)] %}
+        <label>{{ label }}<select name="{{ field }}" required><option value="">Select {{ field }}</option>{% for option in options %}<option>{{ option }}</option>{% endfor %}</select></label>
+        {% endfor %}
+        <label>Annual family income (₹)<input name="income" type="number" required min="0" max="9007199254740991" placeholder="Amount in whole rupees"></label>
+        <label>Previous examination (%)<input name="marks" type="number" required min="0" max="100" step="any" placeholder="0 to 100"></label>
+        <div class="actions wide"><button type="submit">Check Eligibility</button><button class="secondary" type="reset">Reset</button></div>
+      </form>
+    </section>
+    <section class="panel results" aria-labelledby="result-heading"><div class="heading"><h2 id="result-heading">Potential Matches</h2><span id="count">0</span></div>
+      <p role="status">Confirmed eligible schemes: <strong id="confirmed-count">0</strong></p>
+      <p id="status" role="status">Complete your profile to see matching schemes.</p>
+      <div id="cards"></div>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">Student Scheme Finder <span>Eligibility guidance for students</span></div></footer>
+</body></html>

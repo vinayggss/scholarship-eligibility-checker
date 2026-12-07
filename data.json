@@ -1,0 +1,289 @@
+[
+  {
+    "name": "PM-USP Central Sector Scholarship for College and University Students",
+    "description": "Supports students entering a regular degree course after Class 12. This entry covers fresh applications.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [],
+    "max_income": 450000,
+    "min_marks": null,
+    "states": [],
+    "education": [
+      "Undergraduate"
+    ],
+    "benefits": "Scholarship towards everyday expenses during higher education.",
+    "link": "https://scholarships.gov.in/",
+    "source": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/FAQs_PM_USP_CSSS_scheme.pdf",
+    "extra": [
+      "My Class 12 result was above the 80th percentile for my board and stream.",
+      "I entered the first year of a regular degree at a recognised Indian institution without a gap after Class 12.",
+      "I receive no other scholarship or fee reimbursement."
+    ]
+  },
+  {
+    "name": "Karnataka Arivu Education Loan",
+    "description": "Helps Karnataka minority students finance an eligible professional course through a repayable loan.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [],
+    "max_income": 800000,
+    "min_marks": null,
+    "states": [
+      "Karnataka"
+    ],
+    "education": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "benefits": "A repayable education loan towards eligible course fees.",
+    "link": "https://kmdconline.karnataka.gov.in/Portal/home",
+    "source": "https://cdnbbsr.s3waas.gov.in/s38182fa34e3615c643a9dddca59ab80f9/uploads/2026/02/202602191242606134.pdf#page=112",
+    "extra": [
+      "I belong to the Muslim, Christian, Sikh, Buddhist, Jain or Parsi community.",
+      "I have a KEA-allotted seat through the relevant entrance examination in a course covered by the current Arivu notice."
+    ]
+  },
+  {
+    "name": "Prime Minister's Scholarship for Wards and Widows of Ex-Service Personnel",
+    "description": "Supports eligible service families entering an approved professional course. This entry covers fresh applications.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [],
+    "max_income": null,
+    "min_marks": 60,
+    "states": [],
+    "education": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "benefits": "A scholarship during the approved professional course, subject to selection and renewal rules.",
+    "link": "https://online.ksb.gov.in/",
+    "source": "https://swd.hp.gov.in/wp-content/uploads/2024/08/Information-Brochure-2024-25.pdf",
+    "extra": [
+      "I am a dependent ward or widow in an eligible Armed Forces or Coast Guard service and rank category listed in the KSB guidelines.",
+      "I entered the first year of a KSB-approved professional course in India this academic year through regular admission.",
+      "The percentage I entered is my aggregate in the qualifying Class 12, diploma or graduation examination specified for this course."
+    ]
+  },
+  {
+    "name": "Post-Matric Scholarship for SC Students",
+    "description": "Helps Scheduled Caste students continue studying after Class 10.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [
+      "SC"
+    ],
+    "max_income": 250000,
+    "min_marks": null,
+    "states": [],
+    "education": [
+      "Class 11",
+      "Class 12",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate",
+      "Doctoral"
+    ],
+    "benefits": "Eligible compulsory non-refundable fees and an academic allowance.",
+    "link": "https://scholarships.gov.in/",
+    "source": "https://www.socialjustice.gov.in/writereaddata/UploadFile/PMS_for_SCs_Scheme_Guidelines.pdf",
+    "extra": [
+      "I am an Indian citizen studying in India.",
+      "I hold SC status in my domicile state and passed the qualifying examination for my recognised post-matric course.",
+      "My course meets the scheme rules on repeated levels of study and overlapping scholarships."
+    ]
+  },
+  {
+    "name": "Post-Matric Scholarship for ST Students",
+    "description": "Supports Scheduled Tribe students enrolled in recognised courses after matriculation.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [
+      "ST"
+    ],
+    "max_income": 250000,
+    "min_marks": null,
+    "states": [],
+    "education": [
+      "Class 11",
+      "Class 12",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate",
+      "Doctoral"
+    ],
+    "benefits": "Eligible compulsory course fees and a maintenance allowance.",
+    "link": "https://scholarships.gov.in/",
+    "source": "https://tribal.nic.in/ScholarshiP.aspx",
+    "extra": [
+      "I am an Indian citizen studying in India.",
+      "I have passed Class 10 or its equivalent and hold ST status in my domicile state.",
+      "My course and institution are recognised under my state's post-matric notification."
+    ]
+  },
+  {
+    "name": "National Scholarship for Higher Education of ST Students",
+    "description": "Supports Scheduled Tribe students on prescribed courses at institutions listed by the Ministry of Tribal Affairs.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [
+      "ST"
+    ],
+    "max_income": 600000,
+    "min_marks": null,
+    "states": [],
+    "education": [
+      "Undergraduate",
+      "Postgraduate"
+    ],
+    "benefits": "Eligible fees, a stipend, and allowances for books and a computer.",
+    "link": "https://scholarships.gov.in/",
+    "source": "https://tribal.nic.in/ScholarshiP.aspx",
+    "extra": [
+      "I am an Indian citizen studying in India.",
+      "I secured admission to a course and institution on the ministry's current Top Class list."
+    ]
+  },
+  {
+    "name": "Vidyasiri Food and Accommodation Scheme for Minority Students",
+    "description": "Helps Karnataka minority students studying away from their rural home when a hostel seat is unavailable.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [],
+    "max_income": 200000,
+    "min_marks": null,
+    "states": [
+      "Karnataka"
+    ],
+    "education": [
+      "Class 11",
+      "Class 12",
+      "Diploma",
+      "Undergraduate",
+      "Postgraduate",
+      "Doctoral"
+    ],
+    "benefits": "Financial assistance for food and accommodation during the academic year.",
+    "link": "https://sevasindhu.karnataka.gov.in/",
+    "source": "https://kla.kar.nic.in/council/house/Paperlaid/146/30.pdf#page=202",
+    "extra": [
+      "I belong to the Muslim, Christian, Sikh, Buddhist, Jain or Parsi community.",
+      "I live in a rural area more than 5 km from my college in Karnataka.",
+      "I applied for a hostel place and could not obtain one because seats were unavailable."
+    ],
+    "income_exclusive": true
+  },
+  {
+    "name": "Pre-Matric Scholarship for SC Students",
+    "description": "Supports full-time Scheduled Caste students during Classes 9 and 10.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [
+      "SC"
+    ],
+    "max_income": 250000,
+    "min_marks": null,
+    "states": [],
+    "education": [
+      "Class 9",
+      "Class 10"
+    ],
+    "benefits": "An academic allowance with different rates for day scholars and hostel residents.",
+    "link": "https://scholarships.gov.in/",
+    "source": "https://socialjustice.gov.in/schemes/23",
+    "extra": [
+      "I am an Indian citizen studying in India.",
+      "I study full-time and hold SC status in my domicile state."
+    ]
+  },
+  {
+    "name": "Pre-Matric Scholarship for ST Students",
+    "description": "Helps Scheduled Tribe students meet the cost of attending Classes 9 and 10.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [
+      "ST"
+    ],
+    "max_income": 250000,
+    "min_marks": null,
+    "states": [],
+    "education": [
+      "Class 9",
+      "Class 10"
+    ],
+    "benefits": "Maintenance support for day scholars and hostel residents.",
+    "link": "https://scholarships.gov.in/",
+    "source": "https://tribal.nic.in/ScholarshiP.aspx",
+    "extra": [
+      "I am an Indian citizen studying in India.",
+      "I am a regular full-time student at an eligible school, hold ST status in my domicile state and receive no other centrally funded pre-matric scholarship."
+    ]
+  },
+  {
+    "name": "Pre-Matric Scholarship for Children of Workers in Specified Occupations",
+    "description": "Supports children of workers in specified occupations through Class 10. This checker covers Classes 9 and 10.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [],
+    "max_income": null,
+    "min_marks": null,
+    "states": [],
+    "education": [
+      "Class 9",
+      "Class 10"
+    ],
+    "benefits": "An academic allowance for eligible pupils.",
+    "link": "https://scholarships.gov.in/",
+    "source": "https://socialjustice.gov.in/schemes/23",
+    "extra": [
+      "I am an Indian citizen studying in India.",
+      "I study full-time and can obtain the prescribed certificate that my parent or guardian is a manual scavenger, tanner, flayer, waste picker or worker engaged in hazardous cleaning as defined in the guidelines."
+    ]
+  },
+  {
+    "name": "AICTE Pragati Scholarship",
+    "description": "Helps girl students begin a technical diploma or undergraduate degree. This entry covers fresh applications.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [],
+    "max_income": 800000,
+    "min_marks": null,
+    "states": [],
+    "education": [
+      "Diploma",
+      "Undergraduate"
+    ],
+    "benefits": "Financial support for technical education, including books, equipment and course expenses.",
+    "link": "https://scholarships.gov.in/",
+    "source": "https://banglaruchchashiksha.wb.gov.in/scholarship_schemes",
+    "extra": [
+      "I am a girl student and would be one of at most two girls receiving Pragati in my family.",
+      "This academic year I entered an AICTE-approved technical programme in first year, or in second year through lateral entry.",
+      "My admission route meets AICTE requirements and the gap after my qualifying examination was at most two years.",
+      "I can provide the required family income certificate and receive no other scholarship, stipend, salary or similar financial assistance during the course."
+    ]
+  },
+  {
+    "name": "AICTE Saksham Scholarship",
+    "description": "Helps students with disabilities begin a technical diploma or undergraduate degree. This entry covers fresh applications.",
+    "min_age": null,
+    "max_age": null,
+    "categories": [],
+    "max_income": 800000,
+    "min_marks": null,
+    "states": [],
+    "education": [
+      "Diploma",
+      "Undergraduate"
+    ],
+    "benefits": "Financial support for technical education, including books, equipment and course expenses.",
+    "link": "https://scholarships.gov.in/",
+    "source": "https://banglaruchchashiksha.wb.gov.in/scholarship_schemes",
+    "extra": [
+      "I have a disability of at least 40% certified by a competent medical authority.",
+      "This academic year I entered an AICTE-approved technical programme in first year, or in second year through lateral entry.",
+      "My admission route meets AICTE requirements and the gap after my qualifying examination was at most two years.",
+      "I can provide the required family income certificate and receive no other scholarship, stipend, salary or similar financial assistance during the course."
+    ]
+  }
+]
